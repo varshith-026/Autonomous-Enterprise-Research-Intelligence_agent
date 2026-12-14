@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meridian — Research desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="rail">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <p class="word">Meridian</p>
+          <p class="sub">Research desk</p>
+        </div>
+      </div>
+      <button class="ghost" id="new-brief" type="button">New brief</button>
+      <p class="rail-label">Archive</p>
+      <nav class="archive" id="archive" aria-label="Past investigations"></nav>
+      <div class="rail-foot">
+        <p id="health-line">Connecting…</p>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <header class="mast">
+        <p class="kicker">Investigation</p>
+        <h1 id="stage-title">What should the desk look into?</h1>
+        <p class="lede" id="stage-lede">Give a research goal. Meridian will draft a plan, query the library, the ledger, and the open web, then file a cited dossier.</p>
+      </header>
+
+      <form class="composer" id="composer">
+        <label class="sr" for="goal">Research goal</label>
+        <textarea id="goal" name="goal" rows="3" required minlength="12" maxlength="2000" placeholder="Analyze competitor pricing and security compliance across top 3 European fintech APIs"></textarea>
+        <div class="composer-row">
+          <div class="chips" id="chips"></div>
+          <button class="primary" id="run" type="submit">Run investigation</button>
+        </div>
+      </form>
+
+      <section class="plan-card" id="plan-card" hidden>
+        <div class="plan-head">
+          <p class="kicker">Plan</p>
+          <p id="plan-rationale"></p>
+        </div>
+        <ol class="steps" id="steps"></ol>
+      </section>
+
+      <section class="trace" id="trace" aria-live="polite"></section>
+    </main>
+
+    <aside class="dossier" id="dossier-pane">
+      <p class="kicker">Dossier</p>
+      <div id="dossier-empty" class="empty">
+        <p>The brief appears here after tools have run. Citations stay attached to each finding.</p>
+      </div>
+      <article id="dossier" hidden></article>
+    </aside>
+  </div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

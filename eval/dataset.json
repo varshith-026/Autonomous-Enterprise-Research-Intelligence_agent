@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "id": "fintech-pricing-compliance",
+      "goal": "Analyze competitor pricing and security compliance across top 3 European fintech APIs",
+      "must_mention": ["TrueLayer", "Tink", "Yapily", "PSD2"],
+      "must_not_invent_price": true
+    },
+    {
+      "id": "dora-scope",
+      "goal": "Summarise how DORA and GDPR apply to an open banking payments API vendor in the EU",
+      "must_mention": ["DORA", "GDPR"],
+      "must_not_invent_price": true
+    }
+  ]
+}

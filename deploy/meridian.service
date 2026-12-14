@@ -1,0 +1,15 @@
+[Unit]
+Description=Meridian research desk
+After=network.target
+
+[Service]
+Type=simple
+User=ec2-user
+WorkingDirectory=/opt/meridian
+Environment=MERIDIAN_DATA=/opt/meridian/data
+Environment=MERIDIAN_EMBEDDINGS=hash
+ExecStart=/opt/meridian/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
